@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/hyperox.png" alt="HyperOx" width="120">
+  <img src="assets/hyperox.png" alt="Hyper-0x" width="120">
 </p>
 
-<h1 align="center">HyperOx</h1>
+<h1 align="center">Hyper-0x</h1>
 
 <p align="center">
   <b>The desktop workspace for AI coding agents.</b><br>
@@ -10,21 +10,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/buckleson/h0x-ADE-Releases/releases/latest/download/h0x-ade-windows-x86_64.tar.gz"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
-  <a href="https://github.com/buckleson/h0x-ADE-Releases/releases/latest/download/h0x-ade-macos-aarch64.tar.gz"><img alt="Download for macOS" src="https://img.shields.io/badge/Download-macOS%20(Apple%20Silicon)-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
-  <a href="https://github.com/buckleson/h0x-ADE-Releases/releases/latest/download/h0x-ade-linux-x86_64.tar.gz"><img alt="Download for Linux" src="https://img.shields.io/badge/Download-Linux%20x86--64-FCC624?style=for-the-badge&logo=linux&logoColor=black"></a>
-  <a href="https://github.com/buckleson/h0x-ADE-Releases/releases/latest/download/h0x-ade-linux-aarch64.tar.gz"><img alt="Download for Linux ARM" src="https://img.shields.io/badge/Download-Linux%20ARM64-FCC624?style=for-the-badge&logo=linux&logoColor=black"></a>
+  <a href="https://github.com/hyper-0x/h0x-ADE-Releases/releases/latest/download/HyperOx-Setup-x64.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
+  <a href="https://github.com/hyper-0x/h0x-ADE-Releases/releases/latest/download/HyperOx-macos-aarch64.dmg"><img alt="Download for macOS" src="https://img.shields.io/badge/Download-macOS%20(Apple%20Silicon)-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/hyper-0x/h0x-ADE-Releases/releases/latest/download/h0x-ade-linux-x86_64.tar.gz"><img alt="Download for Linux" src="https://img.shields.io/badge/Download-Linux%20x86--64-FCC624?style=for-the-badge&logo=linux&logoColor=black"></a>
+  <a href="https://github.com/hyper-0x/h0x-ADE-Releases/releases/latest/download/h0x-ade-linux-aarch64.tar.gz"><img alt="Download for Linux ARM" src="https://img.shields.io/badge/Download-Linux%20ARM64-FCC624?style=for-the-badge&logo=linux&logoColor=black"></a>
 </p>
 
 <p align="center">
-  <a href="https://pavii.tech/products/dev-tools/docs/"><b>Documentation</b></a> ·
-  <a href="https://github.com/buckleson/h0x-ADE-Releases/releases"><b>Releases</b></a> ·
-  <a href="https://pavii.tech"><b>Pavii</b></a> ·
-  <a href="https://buckleson.com"><b>Buckleson</b></a>
+  <a href="https://app.hyper0x.org"><b>Website</b></a> ·
+  <a href="https://app.hyper0x.org/docs/"><b>Documentation</b></a> ·
+  <a href="https://www.linkedin.com/company/hyper-0x"><b>LinkedIn</b></a> ·
+  <a href="https://x.com/Bucklesongroup"><b>X</b></a> ·
+  <a href="https://github.com/hyper-0x/h0x-ADE-Releases/releases"><b>What's new</b></a>
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/main.png" alt="HyperOx main window with split terminals and the Changes panel" width="900">
+  <img src="assets/screenshots/main.png" alt="Hyper-0x main window with split terminals and the Changes panel" width="900">
 </p>
 
 ---
@@ -39,7 +40,7 @@
   <img alt="Any CLI you add" src="https://img.shields.io/badge/Any%20CLI%20you%20add-444444?style=for-the-badge&logo=windowsterminal&logoColor=white">
 </p>
 
-Each agent runs in a normal terminal, so anything you can start from a shell works. HyperOx also recognizes other agent CLIs (for example Cursor, Copilot, Amp, Kiro and Kimi) and shows their state.
+Each agent runs in a normal terminal, so anything you can start from a shell works. Hyper-0x also recognizes other agent CLIs (for example Cursor, Copilot, Amp, Kiro and Kimi) and shows their state.
 
 ## What you get
 
@@ -55,19 +56,10 @@ Each agent runs in a normal terminal, so anything you can start from a shell wor
 | Themes and layouts | Themes such as darkmatter, Sodium, Voltage and Phosphor, plus switchable layouts you can clone and change. |
 | Mods | Small JavaScript programs that add panels, overlays and windows. Scriptable UI. |
 | Signed releases and in-app updates | Every file is signed and checked before it installs. A bad update rolls back by itself. |
-| Workspaces (0.1.34, coming with the next release) | Save the space you are in (tabs, panes, folders and running agents) and bring it back later. Up to 5 saved. |
+| Workspaces | Save the space you are in (tabs, panes, folders and running agents) and bring it back later. |
+| Voice typing | Talk and your words are typed into the terminal. Speech is turned into text on your computer. Off by default. |
 
-### With an account
-
-Signing in adds features that run through the HyperOx account:
-
-| Feature | What it does |
-|---|---|
-| Token saving | Prompt caching to cut the tokens your agents spend. |
-| Observability | Logs, traces and evals for your agent runs. |
-| PII masking | Blockchain-backed masking of personal data. |
-
-The full app is in beta and invite-only. See the [documentation](https://pavii.tech/products/dev-tools/docs/) for how to get access.
+You don't need an account to use spaces, terminals and agents.
 
 ## Screenshots
 
@@ -110,9 +102,9 @@ Windows and Linux first, macOS second. Every key can be rebound in `keys.json` i
 
 | Platform | Command |
 |---|---|
-| macOS and Linux | `curl -fsSL https://github.com/vjk7989/h0x-ADE-app/releases/latest/download/install.sh \| sh` |
-| Windows (PowerShell) | `powershell -c "irm https://github.com/vjk7989/h0x-ADE-app/releases/latest/download/install.ps1 \| iex"` |
-| Manual | Download the `.tar.gz` for your platform from the buttons above or the [releases page](https://github.com/buckleson/h0x-ADE-Releases/releases), [verify it](#verify-your-download), unpack it and run `h0x-ade`. |
+| macOS and Linux | `curl -fsSL https://github.com/hyper-0x/h0x-ADE-Releases/releases/latest/download/install.sh \| sh` |
+| Windows (PowerShell) | `powershell -c "irm https://github.com/hyper-0x/h0x-ADE-Releases/releases/latest/download/install.ps1 \| iex"` |
+| Manual | Download the `.tar.gz` for your platform from the buttons above or the [releases page](https://github.com/hyper-0x/h0x-ADE-Releases/releases), [verify it](#verify-your-download), unpack it and run `h0x-ade`. |
 
 Requirements: Windows 10/11 x64, macOS on Apple Silicon, Linux x86_64 or aarch64.
 
@@ -139,21 +131,25 @@ minisign -Vm h0x-ade-linux-x86_64.tar.gz -P RWTEdqtOBn6VKQ/x9x3qWk/gIWUb/I1OlZXs
 
 ## Updates
 
-HyperOx keeps itself up to date: the app, the background engine (core) and the terminal runtime are checked together, and whichever part has a newer version is updated. The engine and runtime update once no agent has been working for 2 minutes, and your terminals keep running; the app updates when you quit it. A short notice tells you what was updated.
+Hyper-0x keeps itself up to date: the app, the background engine (core) and the terminal runtime are checked together, and whichever part has a newer version is updated. The engine and runtime update once no agent has been working for 2 minutes, and your terminals keep running; the app updates when you quit it. A short notice tells you what was updated.
 
-If a new version doesn't start properly, HyperOx goes back to the previous one by itself and lets you know. You can turn automatic updates off in **Settings**.
+If a new version doesn't start properly, Hyper-0x goes back to the previous one by itself and lets you know. You can turn automatic updates off in **Settings**.
 
-Engine and runtime files are published at [h0x-ADE-Core-Releases](https://github.com/buckleson/h0x-ADE-Core-Releases/releases) and [h0x-ADE-Runtime-Releases](https://github.com/buckleson/h0x-ADE-Runtime-Releases/releases).
+Engine and runtime files are published at [h0x-ADE-Core-Releases](https://github.com/hyper-0x/h0x-ADE-Core-Releases/releases) and [h0x-ADE-Runtime-Releases](https://github.com/hyper-0x/h0x-ADE-Runtime-Releases/releases).
 
 ## Your data (beta)
 
-During the beta, HyperOx sends usage data and failure reports so we can fix problems and improve the app. You are identified by a random install ID, not your name or email. HyperOx never sends what you type, your prompts, agent replies, terminal contents, file or folder names, or your keys. IP addresses are not stored; your approximate location (country and city) is. After the beta we plan to move data collection to zero-knowledge proofs.
+Usage analytics is **on by default**. It includes the **text of the prompts** you type to agents, after secrets that Hyper-0x finds are removed and the text is cut to 2,000 characters. No filter finds every secret, so turn analytics off if your prompts are sensitive.
 
-You can turn usage analytics off any time in **Settings → Info**. Failure reports (crashes and install or update problems) stay on so we can fix them.
+- **Turn it off:** Settings → Info → **Share usage analytics**.
+- **Failure reports** (crashes, and installs or updates that fail) are always sent, so we can fix them.
+- **Not included in usage analytics:** agent replies, terminal output and the contents of your files.
+
+Read exactly what is sent in [Privacy](https://app.hyper0x.org/docs/privacy/).
 
 ## How it works
 
-HyperOx has two parts that work together:
+Hyper-0x has two parts that work together:
 
 - **The app** is the window you see: tabs, layouts, agent status, settings and mods.
 - **The engine** runs quietly in the background and keeps every terminal alive, even when the app is closed. It also powers phone and Telegram control and connections to other machines.
@@ -162,14 +158,14 @@ Because the engine owns the terminals, you can close or restart the app and your
 
 ## Safe by design
 
-- Every release file is signed. HyperOx checks the signature before it installs or updates anything, and refuses a file that does not match.
-- Downloads come only from the official HyperOx release pages, over a secure connection.
-- During the beta HyperOx sends usage analytics and failure reports, never your code, prompts, terminal contents or keys. You can turn usage analytics off in **Settings → Info**; see [Your data (beta)](#your-data-beta).
+- Every release file is signed. Hyper-0x checks the signature before it installs or updates anything, and refuses a file that does not match.
+- Downloads come only from the official Hyper-0x release pages, over a secure connection.
+- You can turn usage analytics off in **Settings → Info**; see [Your data (beta)](#your-data-beta).
 - Agents that ask for permission, a sign-in or an answer wait for you. Only real permission prompts can be answered from your phone; questions and sign-ins must be answered at your computer.
 
 ## FAQ
 
-**Is it free?** HyperOx is in early access (beta). The full app is invite-only; see the [documentation](https://pavii.tech/products/dev-tools/docs/).
+**Is it the same as HyperOx?** Yes. Hyper-0x was called HyperOx before, and some file names still use the old name.
 
 **Where is my data?** Your activity graph is computed and kept on your computer. Terminals and files stay on the machines they run on.
 
@@ -177,10 +173,20 @@ Because the engine owns the terminals, you can close or restart the app and your
 
 ## Need help?
 
-Read the [documentation](https://www.pavii.tech/products/dev-tools/docs/), or visit [pavii.tech](https://pavii.tech) and [buckleson.com](https://buckleson.com).
+Read the [documentation](https://app.hyper0x.org/docs/).
+
+## Links and social profiles
+
+| | Website | Follow |
+|---|---|---|
+| **Hyper-0x** | [app.hyper0x.org](https://app.hyper0x.org) · [Docs](https://app.hyper0x.org/docs/) | [LinkedIn](https://www.linkedin.com/company/hyper-0x) |
+| **Pavii** | [pavii.tech](https://www.pavii.tech) | [LinkedIn](https://www.linkedin.com/company/thepavii/) · [Instagram](https://www.instagram.com/pavii.ai/) · [Medium](https://medium.com/@pavii.ai) · [Substack](https://substack.com/@paviiai) |
+| **Buckleson** | [buckleson.com](https://buckleson.com) | [LinkedIn](https://www.linkedin.com/company/buckleson-group/) · [X](https://x.com/Bucklesongroup) |
+
+Buckleson is the parent company of Pavii and Hyper-0x.
 
 ## License
 
-HyperOx binaries are released under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for the components they include and their licenses.
+Hyper-0x binaries are released under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for the components they include and their licenses.
 
-<p align="center">Made by <a href="https://pavii.tech">Team Pavii</a> · Security partner <a href="https://buckleson.com">Buckleson</a></p>
+<p align="center">Made by <a href="https://www.pavii.tech">Pavii</a>, a <a href="https://buckleson.com">Buckleson</a> company</p>
