@@ -2,7 +2,7 @@
   <img src="assets/hyperox.png" alt="Hyper-0x" width="120">
 </p>
 
-<h1 align="center">Hyper-0x</h1>
+<h1 align="center">Hyper-0x ADE</h1>
 
 <p align="center">
   <b>The desktop workspace for AI coding agents.</b><br>
@@ -165,7 +165,9 @@ Because the engine owns the terminals, you can close or restart the app and your
 
 ## FAQ
 
-**Is it the same as HyperOx?** Yes. Hyper-0x was called HyperOx before, and some file names still use the old name.
+**What is ADE?** Agentic development environment: one app for all your coding agents. You will also see the short name h0x ADE.
+
+**Is it the same as HyperOx?** Yes. The app was called HyperOx before, and some file names still use the old name.
 
 **Where is my data?** Your activity graph is computed and kept on your computer. Terminals and files stay on the machines they run on.
 
@@ -173,7 +175,7 @@ Because the engine owns the terminals, you can close or restart the app and your
 
 ## Need help?
 
-Read the [documentation](https://app.hyper0x.org/docs/).
+[Documentation](https://app.hyper0x.org/docs/) · [Privacy](https://app.hyper0x.org/docs/privacy/) · [Report a problem](https://github.com/hyper-0x/h0x-ADE-Releases/issues)
 
 ## Links and social profiles
 
