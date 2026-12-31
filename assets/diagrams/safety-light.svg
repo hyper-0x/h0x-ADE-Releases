@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Your agents connect to Hyper-0x ADE. It checks skills and commands, waits for your approval and shows the changes. An action runs, asks you, or is stopped.">
+<rect width="1200" height="470" rx="24" fill="#f6f6f6"/>
+<text x="140" y="58" font-size="18" font-weight="600" fill="#0a0a0a" text-anchor="middle">Connect your agents</text>
+<text x="600" y="58" font-size="18" font-weight="600" fill="#0a0a0a" text-anchor="middle">Hyper-0x ADE keeps watch</text>
+<text x="1060" y="58" font-size="18" font-weight="600" fill="#0a0a0a" text-anchor="middle">What happens next</text>
+<path d="M240 114 C 300 114 290 254 350 254" fill="none" stroke="#d9d9d9" stroke-width="2"/>
+<rect x="40" y="88" width="200" height="52" rx="12" fill="#ffffff" stroke="#d9d9d9"/>
+<text x="140" y="120" font-size="17" font-weight="500" fill="#0a0a0a" text-anchor="middle">Claude Code</text>
+<path d="M240 184 C 300 184 290 254 350 254" fill="none" stroke="#d9d9d9" stroke-width="2"/>
+<rect x="40" y="158" width="200" height="52" rx="12" fill="#ffffff" stroke="#d9d9d9"/>
+<text x="140" y="190" font-size="17" font-weight="500" fill="#0a0a0a" text-anchor="middle">Codex</text>
+<path d="M240 254 C 300 254 290 254 350 254" fill="none" stroke="#d9d9d9" stroke-width="2"/>
+<rect x="40" y="228" width="200" height="52" rx="12" fill="#ffffff" stroke="#d9d9d9"/>
+<text x="140" y="260" font-size="17" font-weight="500" fill="#0a0a0a" text-anchor="middle">OpenCode</text>
+<path d="M240 324 C 300 324 290 254 350 254" fill="none" stroke="#d9d9d9" stroke-width="2"/>
+<rect x="40" y="298" width="200" height="52" rx="12" fill="#ffffff" stroke="#d9d9d9"/>
+<text x="140" y="330" font-size="17" font-weight="500" fill="#0a0a0a" text-anchor="middle">Gemini CLI</text>
+<path d="M240 394 C 300 394 290 254 350 254" fill="none" stroke="#d9d9d9" stroke-width="2"/>
+<rect x="40" y="368" width="200" height="52" rx="12" fill="#ffffff" stroke="#d9d9d9"/>
+<text x="140" y="400" font-size="17" font-weight="500" fill="#0a0a0a" text-anchor="middle">Your own CLI</text>
+<rect x="350" y="84" width="500" height="340" rx="20" fill="#ffffff" stroke="#0a0a0a" stroke-width="1.5"/>
+<circle cx="394" cy="137" r="17" fill="#0a0a0a"/>
+<text x="394" y="143" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">1</text>
+<text x="428" y="131" font-size="18" font-weight="600" fill="#0a0a0a" text-anchor="start">Skill and MCP check</text>
+<text x="428" y="155" font-size="15.5" font-weight="400" fill="#555555" text-anchor="start">Flags risky skills when an agent starts</text>
+<path d="M376 177H824" stroke="#d9d9d9"/>
+<circle cx="394" cy="217" r="17" fill="#0a0a0a"/>
+<text x="394" y="223" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">2</text>
+<text x="428" y="211" font-size="18" font-weight="600" fill="#0a0a0a" text-anchor="start">Safe agents</text>
+<text x="428" y="235" font-size="15.5" font-weight="400" fill="#555555" text-anchor="start">Logs or blocks risky commands (Claude Code)</text>
+<path d="M376 257H824" stroke="#d9d9d9"/>
+<circle cx="394" cy="297" r="17" fill="#0a0a0a"/>
+<text x="394" y="303" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
+<text x="428" y="291" font-size="18" font-weight="600" fill="#0a0a0a" text-anchor="start">Your approval</text>
+<text x="428" y="315" font-size="15.5" font-weight="400" fill="#555555" text-anchor="start">An agent that needs permission waits for you</text>
+<path d="M376 337H824" stroke="#d9d9d9"/>
+<circle cx="394" cy="377" r="17" fill="#0a0a0a"/>
+<text x="394" y="383" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">4</text>
+<text x="428" y="371" font-size="18" font-weight="600" fill="#0a0a0a" text-anchor="start">Review</text>
+<text x="428" y="395" font-size="15.5" font-weight="400" fill="#555555" text-anchor="start">Read every change before you commit it</text>
+<path d="M850 254 C 905 254 895 140 950 140" fill="none" stroke="#1a7f37" stroke-width="2"/>
+<rect x="950" y="98" width="220" height="84" rx="12" fill="#ffffff" stroke="#1a7f37"/>
+<text x="1060" y="134" font-size="19" font-weight="600" fill="#1a7f37" text-anchor="middle">Runs</text>
+<text x="1060" y="159" font-size="15" font-weight="400" fill="#555555" text-anchor="middle">No risk was found</text>
+<path d="M850 254 C 905 254 895 254 950 254" fill="none" stroke="#9a6700" stroke-width="2"/>
+<rect x="950" y="212" width="220" height="84" rx="12" fill="#ffffff" stroke="#9a6700"/>
+<text x="1060" y="248" font-size="19" font-weight="600" fill="#9a6700" text-anchor="middle">Asks you</text>
+<text x="1060" y="273" font-size="15" font-weight="400" fill="#555555" text-anchor="middle">You decide</text>
+<path d="M850 254 C 905 254 895 368 950 368" fill="none" stroke="#cf222e" stroke-width="2"/>
+<rect x="950" y="326" width="220" height="84" rx="12" fill="#ffffff" stroke="#cf222e"/>
+<text x="1060" y="362" font-size="19" font-weight="600" fill="#cf222e" text-anchor="middle">Stopped</text>
+<text x="1060" y="387" font-size="15" font-weight="400" fill="#555555" text-anchor="middle">A risky command is blocked</text>
+</svg>

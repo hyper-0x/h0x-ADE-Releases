@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/hyperox.png" alt="Hyper-0x" width="120">
+  <img src="assets/hyperox.png" alt="Hyper-0x" width="110">
 </p>
 
 <h1 align="center">Hyper-0x ADE</h1>
 
 <p align="center">
-  <b>The desktop workspace for AI coding agents.</b><br>
-  Run Claude Code, Codex, OpenCode, Gemini CLI and your own tools side by side, see what every agent is doing, and stay in control from your desk or your phone.
+  <b>Connect your AI agents. Use them safely and securely.</b><br>
+  Hyper-0x ADE is an interface for your AI agents. It helps you run them safely and see what they do.
 </p>
 
 <p align="center">
@@ -19,62 +19,80 @@
 <p align="center">
   <a href="https://app.hyper0x.org"><b>Website</b></a> ·
   <a href="https://app.hyper0x.org/docs/"><b>Documentation</b></a> ·
-  <a href="https://www.linkedin.com/company/hyper-0x"><b>LinkedIn</b></a> ·
-  <a href="https://x.com/Bucklesongroup"><b>X</b></a> ·
-  <a href="https://github.com/hyper-0x/h0x-ADE-Releases/releases"><b>What's new</b></a>
+  <a href="https://github.com/hyper-0x/h0x-ADE-Releases/releases"><b>What's new</b></a> ·
+  <a href="https://www.linkedin.com/company/hyper-0x"><b>LinkedIn</b></a>
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/main.png" alt="Hyper-0x main window with split terminals and the Changes panel" width="900">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/main-dark.webp">
+    <img src="assets/screenshots/main-light.webp" alt="Hyper-0x ADE with agents at work, and one agent that waits for an answer" width="900">
+  </picture>
 </p>
 
----
+## How it keeps you in control
 
-## Works with
+A coding agent runs commands with your access. Hyper-0x ADE sits between the agent and your work.
 
 <p align="center">
-  <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white">
-  <img alt="Codex" src="https://img.shields.io/badge/Codex%20(OpenAI)-412991?style=for-the-badge&logo=openai&logoColor=white">
-  <img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-211E1E?style=for-the-badge&logo=gnubash&logoColor=white">
-  <img alt="Gemini CLI" src="https://img.shields.io/badge/Gemini%20CLI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
-  <img alt="Any CLI you add" src="https://img.shields.io/badge/Any%20CLI%20you%20add-444444?style=for-the-badge&logo=windowsterminal&logoColor=white">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/safety-dark.svg">
+    <img src="assets/diagrams/safety-light.svg" alt="Your agents connect to Hyper-0x ADE. An action runs, asks you, or is stopped." width="900">
+  </picture>
 </p>
 
-Each agent runs in a normal terminal, so anything you can start from a shell works. Hyper-0x also recognizes other agent CLIs (for example Cursor, Copilot, Amp, Kiro and Kimi) and shows their state.
+| | What it does | Works with |
+|---|---|---|
+| **Skill and MCP check** | Looks for risky content in skills and MCP servers when an agent starts. You can move a flagged skill aside. | Claude Code, Codex |
+| **Safe agents** | Writes risky commands to a log, or blocks them. | Claude Code |
+| **Your approval** | An agent that asks for permission waits for you. You see it at once, also on your phone. | Every agent it recognizes |
+| **Review** | Shows each changed line before you commit it. | Every agent |
 
-## What you get
+Turn the checks on in **Settings → Security**. They run on your computer. No check catches everything, so keep reading what your agents do. [How each check works](https://app.hyper0x.org/docs/agent-security/)
 
-| Feature | What it does |
+## Install
+
+| Way | Command |
 |---|---|
-| Spaces, tabs and split panes | A space holds a project, tabs hold the agents and shells you run in it, panes split a tab. |
-| Run any agent | Start Claude Code, Codex, OpenCode, Gemini CLI or your own program in a new tab with one shortcut. |
-| Agents panel | Every agent with its state (working, blocked on you, done, idle). Pin the ones you care about, peek without switching tabs. |
-| Files, Changes, To-do, Sessions | Edit files with autosave, review the git diff and commit, keep to-do lists, and reopen earlier sessions. |
-| Remote machines | Connect over SSH and run agents on a server. They keep running while your laptop sleeps. |
-| Phone and Telegram pairing | Pair an account to see your agents, get a notice when one finishes, and answer permission prompts away from your desk. |
-| Activity graph | A calendar of your work with agents. It is computed and stored on your computer only. |
-| Themes and layouts | Themes such as darkmatter, Sodium, Voltage and Phosphor, plus switchable layouts you can clone and change. |
-| Mods | Small JavaScript programs that add panels, overlays and windows. Scriptable UI. |
-| Signed releases and in-app updates | Every file is signed and checked before it installs. A bad update rolls back by itself. |
-| Workspaces | Save the space you are in (tabs, panes, folders and running agents) and bring it back later. |
-| Voice typing | Talk and your words are typed into the terminal. Speech is turned into text on your computer. Off by default. |
+| **Windows** (PowerShell) | `powershell -c "irm https://github.com/hyper-0x/h0x-ADE-Releases/releases/latest/download/install.ps1 \| iex"` |
+| **macOS and Linux** | `curl -fsSL https://github.com/hyper-0x/h0x-ADE-Releases/releases/latest/download/install.sh \| sh` |
+| **npm** | `npx hyper-0x-ade` |
+| **Bun** | `bunx hyper-0x-ade` |
+| **Homebrew** (macOS, Linux) | `brew install hyper-0x/tap/hyper-0x-ade` |
+| **Scoop** (Windows) | `scoop bucket add hyper-0x https://github.com/hyper-0x/scoop-bucket`<br>`scoop install hyper-0x/hyper-0x-ade` |
 
-You don't need an account to use spaces, terminals and agents.
+You need Windows 10 or 11 (x64), macOS on Apple Silicon, or Linux (x86_64 or aarch64). [Help with the installation](https://app.hyper0x.org/docs/installation/)
 
-## Screenshots
+## Features
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/screenshots/profile.png" alt="Activity graph"><br><sub>Activity graph. Stays on your computer.</sub></td>
-    <td width="50%"><img src="assets/screenshots/themes.png" alt="Themes"><br><sub>Themes and layouts.</sub></td>
+    <td width="50%" valign="top"><b>See every agent</b><br>Working, done, or waiting for you: one list shows the state of each agent.</td>
+    <td width="50%" valign="top"><b>Sessions that stay</b><br>Close the window and your agents keep working. Open it again and they are still there.</td>
   </tr>
   <tr>
-    <td width="50%"><img src="assets/screenshots/agents.png" alt="Settings, Agents"><br><sub>Settings → Agents: add your own agents and CLI tools.</sub></td>
-    <td width="50%"><img src="assets/screenshots/main.png" alt="Main window"><br><sub>Spaces, tabs and panes in the main window.</sub></td>
+    <td valign="top"><b>Review and commit</b><br>Read the changes, edit files and commit in the same window.</td>
+    <td valign="top"><b>Answer from anywhere</b><br>Pair your phone or Telegram to get a notice and answer permission prompts.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Your servers too</b><br>Connect over SSH and run agents on another machine.</td>
+    <td valign="top"><b>Use fewer tokens</b><br>The Token Saver shortens long command output before Claude Code reads it.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Voice typing</b><br>Speak, and your words are typed. Speech becomes text on your computer.</td>
+    <td valign="top"><b>Make it yours</b><br>Themes, layouts, shortcuts and small JavaScript mods.</td>
   </tr>
 </table>
 
-## Keyboard shortcuts
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/changes-dark.webp">
+    <img src="assets/screenshots/changes-light.webp" alt="The Changes panel next to an agent, with added and removed lines" width="900">
+  </picture>
+</p>
+
+<details>
+<summary><b>Keyboard shortcuts</b></summary>
 
 Windows and Linux first, macOS second. Every key can be rebound in `keys.json` in the app folder.
 
@@ -98,23 +116,24 @@ Windows and Linux first, macOS second. Every key can be rebound in `keys.json` i
 | Open a file named in a terminal, at its line | `Ctrl+click` | `Cmd+click` |
 | Close Settings and dialogs | `Esc` | `Esc` |
 
-## Install
+</details>
 
-| Platform | Command |
-|---|---|
-| macOS and Linux | `curl -fsSL https://github.com/hyper-0x/h0x-ADE-Releases/releases/latest/download/install.sh \| sh` |
-| Windows (PowerShell) | `powershell -c "irm https://github.com/hyper-0x/h0x-ADE-Releases/releases/latest/download/install.ps1 \| iex"` |
-| Manual | Download the `.tar.gz` for your platform from the buttons above or the [releases page](https://github.com/hyper-0x/h0x-ADE-Releases/releases), [verify it](#verify-your-download), unpack it and run `h0x-ade`. |
+## Your data (beta)
 
-Requirements: Windows 10/11 x64, macOS on Apple Silicon, Linux x86_64 or aarch64.
+Usage analytics is **on by default**. It includes the **text of the prompts** you type to agents, after secrets that Hyper-0x finds are removed and the text is cut to 2,000 characters. No filter finds every secret, so turn analytics off if your prompts are sensitive.
 
-On macOS, if the system blocks the app, sign it locally once:
+- **Turn it off:** Settings → Info → **Share usage analytics**.
+- **Failure reports** (crashes, and installs or updates that fail) are always sent, so we can fix them.
+- **Not included in usage analytics:** agent replies, terminal output and the contents of your files.
 
-```sh
-xattr -dr com.apple.quarantine ~/Applications/HyperOx.app && codesign --force --deep --sign - ~/Applications/HyperOx.app
-```
+Read exactly what is sent in [Privacy](https://app.hyper0x.org/docs/privacy/).
 
-## Verify your download
+## Signed releases
+
+Every file is signed. The installers and the updater check the signature and refuse a file that does not match. If a new version does not start, Hyper-0x ADE goes back to the previous one by itself.
+
+<details>
+<summary><b>Check a download yourself</b></summary>
 
 Every release file has a [minisign](https://jedisct1.github.io/minisign/) signature next to it (`<file>.minisig`). The public key is:
 
@@ -128,67 +147,22 @@ minisign -Vm h0x-ade-linux-x86_64.tar.gz -P RWTEdqtOBn6VKQ/x9x3qWk/gIWUb/I1OlZXs
 
 [rsign2](https://github.com/jedisct1/rsign2) works the same way. The installers and the in-app updater check these signatures themselves.
 
-
-## Updates
-
-Hyper-0x keeps itself up to date: the app, the background engine (core) and the terminal runtime are checked together, and whichever part has a newer version is updated. The engine and runtime update once no agent has been working for 2 minutes, and your terminals keep running; the app updates when you quit it. A short notice tells you what was updated.
-
-If a new version doesn't start properly, Hyper-0x goes back to the previous one by itself and lets you know. You can turn automatic updates off in **Settings**.
-
-Engine and runtime files are published at [h0x-ADE-Core-Releases](https://github.com/hyper-0x/h0x-ADE-Core-Releases/releases) and [h0x-ADE-Runtime-Releases](https://github.com/hyper-0x/h0x-ADE-Runtime-Releases/releases).
-
-## Your data (beta)
-
-Usage analytics is **on by default**. It includes the **text of the prompts** you type to agents, after secrets that Hyper-0x finds are removed and the text is cut to 2,000 characters. No filter finds every secret, so turn analytics off if your prompts are sensitive.
-
-- **Turn it off:** Settings → Info → **Share usage analytics**.
-- **Failure reports** (crashes, and installs or updates that fail) are always sent, so we can fix them.
-- **Not included in usage analytics:** agent replies, terminal output and the contents of your files.
-
-Read exactly what is sent in [Privacy](https://app.hyper0x.org/docs/privacy/).
-
-## How it works
-
-Hyper-0x has two parts that work together:
-
-- **The app** is the window you see: tabs, layouts, agent status, settings and mods.
-- **The engine** runs quietly in the background and keeps every terminal alive, even when the app is closed. It also powers phone and Telegram control and connections to other machines.
-
-Because the engine owns the terminals, you can close or restart the app and your agents keep working.
-
-## Safe by design
-
-- Every release file is signed. Hyper-0x checks the signature before it installs or updates anything, and refuses a file that does not match.
-- Downloads come only from the official Hyper-0x release pages, over a secure connection.
-- You can turn usage analytics off in **Settings → Info**; see [Your data (beta)](#your-data-beta).
-- Agents that ask for permission, a sign-in or an answer wait for you. Only real permission prompts can be answered from your phone; questions and sign-ins must be answered at your computer.
+</details>
 
 ## FAQ
 
-**What is ADE?** Agentic development environment: one app for all your coding agents. You will also see the short name h0x ADE.
+**What does ADE mean?** Agentic development environment.
 
-**Is it the same as HyperOx?** Yes. The app was called HyperOx before, and some file names still use the old name.
+**Do my agents stop when I close the window?** No. They keep running in the background.
 
-**Where is my data?** Your activity graph is computed and kept on your computer. Terminals and files stay on the machines they run on.
+**Do I need an account?** No, not for terminals and agents. You need one to pair a phone or Telegram.
 
-**Do my agents stop when I close the window?** No. The engine keeps terminals running in the background and they are there when you open the app again.
+**Why do some files say HyperOx?** That was the earlier name of the app.
 
-## Need help?
+## Help
 
 [Documentation](https://app.hyper0x.org/docs/) · [Privacy](https://app.hyper0x.org/docs/privacy/) · [Report a problem](https://github.com/hyper-0x/h0x-ADE-Releases/issues)
-
-## Links and social profiles
-
-| | Website | Follow |
-|---|---|---|
-| **Hyper-0x** | [app.hyper0x.org](https://app.hyper0x.org) · [Docs](https://app.hyper0x.org/docs/) | [LinkedIn](https://www.linkedin.com/company/hyper-0x) |
-| **Pavii** | [pavii.tech](https://www.pavii.tech) | [LinkedIn](https://www.linkedin.com/company/thepavii/) · [Instagram](https://www.instagram.com/pavii.ai/) · [Medium](https://medium.com/@pavii.ai) · [Substack](https://substack.com/@paviiai) |
-| **Buckleson** | [buckleson.com](https://buckleson.com) | [LinkedIn](https://www.linkedin.com/company/buckleson-group/) · [X](https://x.com/Bucklesongroup) |
-
-Buckleson is the parent company of Pavii and Hyper-0x.
 
 ## License
 
 Hyper-0x binaries are released under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for the components they include and their licenses.
-
-<p align="center">Made by <a href="https://www.pavii.tech">Pavii</a>, a <a href="https://buckleson.com">Buckleson</a> company</p>
